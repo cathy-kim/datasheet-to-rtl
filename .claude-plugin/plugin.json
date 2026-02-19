@@ -1,0 +1,21 @@
+{
+  "name": "datasheet-to-rtl",
+  "version": "1.0.0",
+  "description": "Memory datasheet PDF를 분석하여 RTL/Verilog Memory Controller 코드를 자동 생성하는 Multi-Agent Pipeline. Reads datasheets → Verifies understanding → Classifies into RTL spec → Generates Verilog → Creates testbenches.",
+  "author": {
+    "name": "sjin"
+  },
+  "license": "MIT",
+  "keywords": [
+    "datasheet",
+    "RTL",
+    "Verilog",
+    "memory-controller",
+    "DRAM",
+    "RPC-DRAM",
+    "hardware",
+    "HDL",
+    "testbench",
+    "EDA"
+  ]
+}
